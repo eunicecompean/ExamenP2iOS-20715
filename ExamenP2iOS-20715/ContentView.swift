@@ -8,14 +8,23 @@
 import SwiftUI
 
 struct ContentView: View {
+    
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        NavigationStack {
+            ZStack {
+                
+                Image("wallpaper")
+                    .resizable()
+                
+                NavigationLink(destination:ObjetosView()){
+                    Text("Empezar")
+                        .foregroundStyle(.yellow)
+                }.padding(.top, 650)
+                
+                
+            }.ignoresSafeArea()
         }
-        .padding()
+        
     }
 }
 
